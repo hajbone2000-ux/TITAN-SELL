@@ -1,0 +1,4 @@
+Build status: source project generated; local JAR compilation not completed.
+Reason: bundled Paper API class files use class-file major version 69 (Java 25), while this execution environment only has javac 21 (maximum major version 65). Network access is unavailable, so a JDK 25 toolchain could not be installed.
+Use the included GitHub Actions workflow (Java 25) or a local JDK 25 + Gradle installation to build.
+The generated source has not been runtime-tested on a Paper 26.2 server. Validate it on a test server before production deployment.

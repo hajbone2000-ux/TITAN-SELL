@@ -1,0 +1,17 @@
+name: TITAN-SELL
+version: '${version}'
+main: com.titan.sell.TitanSellPlugin
+api-version: '26.2'
+author: TITAN
+softdepend: [Vault, EssentialsX]
+commands:
+  sell:
+    description: Sell items through TITAN SELL
+    usage: /sell [all|hand|inventory|reload|worth|price|setprice|enchantprice]
+  worth:
+    description: Browse item sell prices
+permissions:
+  titansell.use:
+    default: true
+  titansell.admin:
+    default: op

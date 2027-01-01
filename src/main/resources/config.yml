@@ -1,0 +1,22 @@
+prefix: '<gradient:#00D4FF:#7C4DFF><bold>TITAN SELL</bold></gradient> <dark_gray>»</dark_gray> '
+currency-symbol: '$'
+# If true, an inventory preview is shown before selling.
+confirm-sales: true
+# Material identifiers listed here can never be sold.
+blacklist:
+  - AIR
+  - BEDROCK
+  - BARRIER
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+  - STRUCTURE_BLOCK
+  - STRUCTURE_VOID
+  - JIGSAW
+  - KNOWLEDGE_BOOK
+  - DEBUG_STICK
+  - SPAWNER
+  - END_PORTAL_FRAME
+  - VAULT
+history-file: sales.csv
+worth-items-per-page: 45

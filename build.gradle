@@ -1,0 +1,17 @@
+plugins { id 'java' }
+
+group = 'com.titan'
+version = '1.0.0'
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(25) }
+}
+
+repositories { mavenCentral(); maven { url = 'https://repo.papermc.io/repository/maven-public/' } }
+
+dependencies {
+    compileOnly files('libs/paper-api-26.2.build.119-stable.jar')
+    compileOnly 'net.kyori:adventure-text-minimessage:4.24.0'
+}
+
+processResources { filesMatching('plugin.yml') { expand(version: project.version) } }

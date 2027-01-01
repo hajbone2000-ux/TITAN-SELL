@@ -1,0 +1,8 @@
+# Per-level values: enchantment names are generated from the live Paper registry on first startup.
+# Example:
+# SHARPNESS:
+#   1: 25
+#   2: 50
+#   3: 75
+#   4: 100
+#   5: 125
